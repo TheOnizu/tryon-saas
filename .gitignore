@@ -1,0 +1,23 @@
+# Elixir
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+*.beam
+/config/prod.secret.exs
+/config/runtime.exs
+
+# Remix / Node
+node_modules/
+.env
+.env.local
+.env.*.local
+dist/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
